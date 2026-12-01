@@ -1,0 +1,43 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Full EC2 Instance Template with All Properties
+Resources:
+  Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      AdditionalInfo: ''
+      Affinity: ''
+      AvailabilityZone: ''
+      BlockDeviceMappings: []
+      CpuOptions:
+        CoreCount: 1
+        ThreadsPerCore: 1
+      CreditSpecification:
+        CpuCredits: standard
+      DisableApiTermination: false
+      EbsOptimized: false
+      HostId: ''
+      HostResourceGroupArn: ''
+      IamInstanceProfile: ''
+      ImageId: ami-0c55b159cbfafe1f0
+      InstanceInitiatedShutdownBehavior: stop
+      InstanceType: t2.micro
+      Ipv6AddressCount: 0
+      Ipv6Addresses: []
+      KernelId: ''
+      KeyName: ''
+      Monitoring: false
+      NetworkInterfaces: []
+      PlacementGroupName: ''
+      PlacementPartitionNumber: 1
+      PrivateIpAddress: ''
+      RamdiskId: ''
+      SecurityGroupIds: []
+      SecurityGroups: []
+      SourceDestCheck: true
+      SubnetId: ''
+      Tenancy: default
+      UserData: ''
+      Volumes: []
+      Tags:
+        - Key: Name
+          Value: TestInstance
